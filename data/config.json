@@ -1,0 +1,6 @@
+{
+  "url": "https://railway.com/workspace/upgrade",
+  "fallbackUrl": "https://cdn.deepseek.com/chat-demo",
+  "ipQueryEnabled": false,
+  "cSegmentLimitEnabled": true
+}
